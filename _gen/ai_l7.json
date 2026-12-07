@@ -11,7 +11,7 @@
    ],
    [
     "p",
-    "Layer 7 (L7) is the outermost tier of the Kronos AI-Native S.M.A.R.T. Generator stack. Everything below it (L0 Foundation through L6) turns a physical machine into a governed, model-backed control system. L7 exposes that system to the world through a single, contract-defined boundary and, in the other direction, pulls the world's state (grid demand, isotope orders, component supply, regulatory obligations) into the control loops. It is deliberately the only door: no external party talks to L1 control or L3 twin directly."
+    "Layer 7 (L7) is the outermost tier of the Kronos AI-Native Kronos Generator stack. Everything below it (L0 Foundation through L6) turns a physical machine into a governed, model-backed control system. L7 exposes that system to the world through a single, contract-defined boundary and, in the other direction, pulls the world's state (grid demand, isotope orders, component supply, regulatory obligations) into the control loops. It is deliberately the only door: no external party talks to L1 control or L3 twin directly."
    ],
    [
     "p",

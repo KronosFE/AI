@@ -15,7 +15,7 @@
    ],
    [
     "p",
-    "The lifecycle mirrors the eight-layer S.M.A.R.T. stack. Training and heavy simulation live on <a href=./offline-retraining-on-l0.html>L0</a>; the resulting artifacts are compiled toward the real-time layers only after passing <a href=./pre-deployment-validation-gates.html>validation gates</a>. The control plane (L1) never learns online; it executes only artifacts that MLOps has certified."
+    "The lifecycle mirrors the eight-layer Kronos stack. Training and heavy simulation live on <a href=./offline-retraining-on-l0.html>L0</a>; the resulting artifacts are compiled toward the real-time layers only after passing <a href=./pre-deployment-validation-gates.html>validation gates</a>. The control plane (L1) never learns online; it executes only artifacts that MLOps has certified."
    ],
    [
     "h3",

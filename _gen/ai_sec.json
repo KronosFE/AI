@@ -32,7 +32,7 @@
    ],
    [
     "p",
-    "Zero trust is enforced across the S.M.A.R.T. stack. See <a href=./it-ot-separation.html>IT/OT separation</a> for the coarse split, <a href=./network-segmentation-microsegmentation.html>microsegmentation</a> for the fine-grained one, <a href=./zero-trust-identity.html>zero-trust identity</a> for mTLS between workloads, and <a href=./secure-boot-edge-fpga.html>secure boot</a> plus <a href=./remote-attestation-fpga.html>remote attestation</a> for the edge FPGAs that close the fast control loops."
+    "Zero trust is enforced across the Kronos stack. See <a href=./it-ot-separation.html>IT/OT separation</a> for the coarse split, <a href=./network-segmentation-microsegmentation.html>microsegmentation</a> for the fine-grained one, <a href=./zero-trust-identity.html>zero-trust identity</a> for mTLS between workloads, and <a href=./secure-boot-edge-fpga.html>secure boot</a> plus <a href=./remote-attestation-fpga.html>remote attestation</a> for the edge FPGAs that close the fast control loops."
    ],
    [
     "h3",

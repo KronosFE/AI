@@ -11,7 +11,7 @@
    ],
    [
     "p",
-    "Layer 5 (L5) is the human-facing reasoning tier of the Kronos AI-Native S.M.A.R.T. Generator stack. It consumes predictions and state estimates from <a href=./l3-twin-modeling.html>L3 (twin modeling and AI)</a>, retrieves grounded context from the <a href=./l2-data-fabric.html>L2 data fabric</a>, and proposes actions that are authorized, bounded, and executed only through <a href=./l4-orchestration.html>L4 orchestration</a>. L5 never writes to the hard-real-time control path. It advises; L1 and the autonomous hardware failsafe retain authority."
+    "Layer 5 (L5) is the human-facing reasoning tier of the Kronos AI-Native Kronos Generator stack. It consumes predictions and state estimates from <a href=./l3-twin-modeling.html>L3 (twin modeling and AI)</a>, retrieves grounded context from the <a href=./l2-data-fabric.html>L2 data fabric</a>, and proposes actions that are authorized, bounded, and executed only through <a href=./l4-orchestration.html>L4 orchestration</a>. L5 never writes to the hard-real-time control path. It advises; L1 and the autonomous hardware failsafe retain authority."
    ],
    [
     "p",

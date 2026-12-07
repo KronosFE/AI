@@ -1,7 +1,7 @@
 [
  {
   "slug": "foundations-math-overview",
-  "title": "Mathematical Foundations of the S.M.A.R.T. Generator",
+  "title": "Mathematical Foundations of the Kronos Generator",
   "cat": "foundations-math",
   "lede": "Every AI layer running Hyperion and Aegis/MetroVolt rests on a small set of equations: equilibrium PDEs, MHD eigenproblems, Bayesian inference, and constrained optimization.",
   "body": [
