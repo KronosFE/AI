@@ -1,7 +1,7 @@
 [
  {
   "slug": "ai-native-master-blueprint",
-  "title": "The AI-Native S.M.A.R.T. Generator Master Blueprint",
+  "title": "The AI-Native Kronos Generator Master Blueprint",
   "cat": "overview",
   "lede": "One architecture, eight layers, wired end-to-end into two fusion machines — the breeder (Hyperion) and the burner (Aegis / MetroVolt).",
   "body": [
@@ -1240,7 +1240,7 @@
  },
  {
   "slug": "smart-generator-plant-interface",
-  "title": "The S.M.A.R.T. Generator Plant Interface",
+  "title": "The Kronos Generator Plant Interface",
   "cat": "overview",
   "lede": "The boundary where the software stack meets steel: every layer terminates in a named subsystem, sensor, or actuator on the real machine.",
   "body": [
@@ -1250,7 +1250,7 @@
    ],
    [
     "p",
-    "The S.M.A.R.T. generator is the physical plant the architecture serves, and the plant interface is the contract between them. The blueprint's discipline is that no layer floats free: each terminates in a named subsystem — a magnet, a feedthrough, the divertor, the DEC train — so the software can always be traced to the hardware it controls or observes."
+    "The Kronos generator is the physical plant the architecture serves, and the plant interface is the contract between them. The blueprint's discipline is that no layer floats free: each terminates in a named subsystem — a magnet, a feedthrough, the divertor, the DEC train — so the software can always be traced to the hardware it controls or observes."
    ],
    [
     "h3",

@@ -1870,7 +1870,7 @@
    ],
    [
     "p",
-    "Continuous-control RL drives robotic manipulation, locomotion, and process control. Physical plants such as fusion devices present continuous, multi-input control problems, and published work has applied deep RL to tokamak magnetic control in simulation and on experimental hardware. Kronos machines, including the Hyperion breeder, are at design and simulation stage; any learned control would be developed and validated in simulation first."
+    "Continuous-control RL drives robotic manipulation, locomotion, and process control. Physical plants such as fusion devices present continuous, multi-input control problems, and published work has applied deep RL to tokamak magnetic control in simulation and on experimental hardware. Kronos machines, including the Hyperion breeder, are at the pre-construction stage; any learned control would be developed and validated in simulation first."
    ]
   ],
   "related": [
@@ -2836,7 +2836,7 @@
    ],
    [
     "p",
-    "Kronos machines are at design and simulation stage; the Hyperion breeder is a D-T spherical tokamak concept and the burner is a D-3He tandem-mirror concept, with construction planned to begin Q2 2027. Any learned plasma control for such devices would be developed and validated in simulation first, consistent with the published tokamak-control work and with safe-RL practice. No net-gain hardware claim is made before first-of-a-kind operation."
+    "Kronos machines are at the pre-construction stage; the Hyperion breeder is a D-T spherical tokamak concept and the burner is a D-3He tandem-mirror concept, with construction planned to begin Q2 2027. Any learned plasma control for such devices would be developed and validated in simulation first, consistent with the published tokamak-control work and with safe-RL practice. No net-gain hardware claim is made before first-of-a-kind operation."
    ]
   ],
   "related": [

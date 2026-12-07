@@ -5,7 +5,7 @@
 "cat":"l0-foundation",
 "lede":"L0 is the offline, high-compute substrate that trains, simulates, and re-grounds everything the real-time layers do for both Kronos machines.",
 "body":[
-["h2","Where L0 sits in the S.M.A.R.T. stack"],
+["h2","Where L0 sits in the Kronos stack"],
 ["p","The Kronos AI-native architecture is an eight-layer stack. L0 Foundation is its base: the non-real-time compute substrate where offline multi-physics simulation, batch model retraining, and large-scale reproducible study campaigns run. It is deliberately separated from L1, the microsecond control plane. L0 is allowed to be slow, expansive, and thorough; L1 is not allowed to be anything but fast and deterministic."],
 ["p","Every predictive object that later runs in the real-time <a href=./gpu-clusters-twin-sync.html>digital twin</a> is born here. The Grad-Shafranov surrogates, the physics-informed neural networks, the neutronics response tables, and the anomaly-detection ensembles are all trained on L0 and only then compiled down toward the edge. L0 is the ground truth generator; the fast layers are its accelerated shadows."],
 ["h3","What runs on L0"],
